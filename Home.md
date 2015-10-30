@@ -7,5 +7,7 @@ Additional libraries used:
 -jsoup for HTML parsing
 
 Small demo:
+[http://quintessencebinarydust.altervista.org/ShowsAholic/insta.gif](http://quintessencebinarydust.altervista.org/ShowsAholic/insta.gif)
+
 ![Demo ShowsAholic](http://quintessencebinarydust.altervista.org/ShowsAholic/insta.gif)
 
