@@ -1,6 +1,6 @@
-Welcome to the ShowsAholic wiki!
+# Welcome to the ShowsAholic wiki!
 
-Android APP developed for the Distributed Software Platform course A.Y. 2014/2015.
+Android APP developed for the _Distributed Software Platform_ course A.Y. 2014/2015.
 
 It connects to the TvRage database, performs XML parsing of the search results and then Web Scraping to achieve the needed data (e.g. Synopsis). 
 
